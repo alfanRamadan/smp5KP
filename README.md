@@ -116,6 +116,10 @@ Langkah lengkap untuk pengelola hosting ada di [DEPLOY.md](DEPLOY.md). Semua yan
 ada di repositori ini; database diisi dengan `php artisan migrate` lalu `php artisan db:seed`.
 Setelah web berjalan, database di server menjadi sumber data dan `git pull` hanya memperbarui kode.
 
+Untuk Coolify, tersedia [Dockerfile](Dockerfile) berbasis **PHP 8.4.28 + Apache**.
+Pengaturan environment, database, dan volume dijelaskan di
+[panduan Coolify](DEPLOY.md#9-deployment-di-coolify-dockerfile).
+
 ## Susunan folder
 
 | Folder | Isi |
